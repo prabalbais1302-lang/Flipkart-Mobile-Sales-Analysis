@@ -2,7 +2,7 @@
 
 An end-to-end data analysis project exploring smartphone pricing, brand dominance, discounting strategies, and customer ratings across 3,000+ Flipkart listings using **Python (Pandas)** and **Tableau**.
 
-🔗 **[View Interactive Dashboard on Tableau Public]([https://tableau.com](https://public.tableau.com/views/FlipkartSalesAnalysis_17986129840140/FlipkartMobileMarketAndPricingAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))**
+🔗 **[View Interactive Dashboard on Tableau Public]((https://public.tableau.com/views/FlipkartSalesAnalysis_17986129840140/FlipkartMobileMarketAndPricingAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))**
 
 ---
 
